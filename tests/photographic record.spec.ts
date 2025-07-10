@@ -12,7 +12,7 @@ import { chromium } from 'playwright';
   await page.getByPlaceholder('Contraseña').fill('abc123');
   await page.getByRole('button', { name: 'Ingresar' }).click();
 
-     // Espera a que aparezca la ventana emergente
+     // Espera a que aparezca la ventana emergente poup
     const popup = await page.waitForEvent('popup');
 
       // Localiza el botón dentro de la ventana emergente
