@@ -18,6 +18,14 @@ import { LoginAdminPage } from './Pages/Login_Admin';
            
           }) 
     })
+
+        test.describe('Login Automation', () => {
+        test('Login Administrador', async ({}) => {
+            console.log("Esto es la prueba de creación de repositorios tico ti")
+    
+           
+          }) 
+    })
    
 
 })();
