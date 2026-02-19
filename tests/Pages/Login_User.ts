@@ -27,6 +27,7 @@ export class LoginUserPage{
         await this.usuario.fill('user_F72410.com');  // Usuario sin registro fotografico 
         await this.password.fill('abc123');
         await this.ingresarBoton.click();
+        console.log("cambios otra vez")
         
     }
 
